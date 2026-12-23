@@ -1,0 +1,3 @@
+# Apple Silicon / Python 3.12
+mlx-audio==0.6.13
+numpy>=2.0,<3

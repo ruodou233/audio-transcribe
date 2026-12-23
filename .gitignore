@@ -9,3 +9,12 @@ local-config.md
 transcripts/
 output/
 *.tmp
+__pycache__/
+.venv/
+models/
+*.onnx
+*.safetensors
+*.pcm
+*.draft.jsonl
+*.turns.json
+*.draft.txt
